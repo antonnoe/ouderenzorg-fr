@@ -21,7 +21,7 @@ Niet in de repo vastgelegd. `vercel.json` zet op alles `X-Robots-Tag: noindex, n
 Markdown en losse HTML-fragmenten, geen package.json, geen build. Tests zijn Node-scripts zonder afhankelijkheden en zonder netwerk: `node tests/peil.test.mjs` en `node tests/rekenwijze.test.mjs`.
 
 ## Externe diensten en namen van omgevingsvariabelen
-Geen omgevingsvariabelen in de code. Vercel (alleen headers via `vercel.json`). Het dossier is bedoeld voor WordPress/Divi op Infofrankrijk.com en gebruikt Google Fonts; het noemt DossierFrankrijk, een AI-assistent-widget (iframe) en de abonnee-check via `[ifr_member_attr]`.
+Geen omgevingsvariabelen in de code. Vercel (alleen headers via `vercel.json`). Het dossier is bedoeld voor WordPress/Divi op Infofrankrijk.com en gebruikt zelf gehoste lettertypen (fonts/, geladen van ouderenzorg-fr.vercel.app); het noemt DossierFrankrijk, een AI-assistent-widget (iframe) en de abonnee-check via `[ifr_member_attr]`.
 
 ## Hoe het live gaat
 Niet in de repo vastgelegd. De dossiertekst in `if-dossier/` wordt als HTML in WordPress/Divi geplaatst. De workflow `peil-controle.yml` draait `node tests/peil.test.mjs` bij elke push, wekelijks (maandag) en handmatig.
